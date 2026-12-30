@@ -1,0 +1,46 @@
+# Razno
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Povezano s IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Mapa .vscode sadrži VS Code konfiguraciju; po želji je uključite u
+# verzioniranje pa je ovaj redak zato zakomentiran.
+#.vscode/
+
+# Povezano s Flutterom/Dartom/Pubom
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Povezano sa simbolizacijom
+app.*.symbols
+
+# Povezano sa zatamnjivanjem koda
+app.*.map.json
+
+# Android Studio ovdje stavlja graditeljske datoteke
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+.github-token

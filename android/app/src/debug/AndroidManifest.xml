@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dopuštenje za internet potrebno je samo za razvoj: Flutter alat
+         komunicira s pokrenutom aplikacijom (prekidne točke, brzo osvježavanje).
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>

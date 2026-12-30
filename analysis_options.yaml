@@ -1,0 +1,21 @@
+# Ova datoteka podešava analizator koji statički provjerava Dart kod
+# na pogreške, upozorenja i preporuke.
+#
+# Analizator se može pokrenuti i iz naredbenog retka naredbom `flutter analyze`.
+
+# Sljedeći redak uključuje preporučena pravila za Flutter aplikacije,
+# pakete i dodatke.
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  # Pravila se mogu prilagoditi u odjeljku ispod: isključiti pravila iz
+  # `package:flutter_lints/flutter.yaml` ili uključiti dodatna pravila.
+  # Popis svih pravila nalazi se na https://dart.dev/lints.
+  #
+  # Pojedino pravilo može se zanemariti za jedan redak ili datoteku
+  # sintaksom `// ignore: ime_pravila` odnosno `// ignore_for_file: ime_pravila`.
+  rules:
+    # avoid_print: false  # Odkomentirajte za isključivanje pravila `avoid_print`
+    # prefer_single_quotes: true  # Odkomentirajte za uključivanje pravila `prefer_single_quotes`
+
+# Dodatne informacije: https://dart.dev/guides/language/analysis-options

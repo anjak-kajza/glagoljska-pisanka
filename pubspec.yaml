@@ -1,0 +1,32 @@
+name: glagoljska_pisanka
+description: "Glagoljska pisanka - didaktička aplikacija za učenje glagoljice."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_tts: ^4.2.5
+  audioplayers: ^6.8.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/
+    - assets/fonts/LICENSE-GlagolicaMissalDB.txt
+    - assets/fonts/CC-BY-SA-4.0-pravni-tekst.txt
+
+  fonts:
+    - family: Glagolica
+      fonts:
+        - asset: assets/fonts/GlagolicaMissalDB.ttf
