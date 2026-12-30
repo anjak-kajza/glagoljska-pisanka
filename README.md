@@ -26,6 +26,9 @@ izgovori na hrvatskom jeziku.
   teksta (TTS, `hr-HR`).
 - Ikona zvučnika u mjehuriću: dok zvuk traje, oko nje se šire valovi kao
   vizualni znak da uređaj govori.
+- Ekran „O aplikaciji” (gumb s informacijom u zaglavlju): prikazuje ovaj
+  README (o aplikaciji, zahvale, licenca) i popis licenci — Apache 2.0,
+  obavijesti, licencu fonta (CC BY-SA 4.0) i licence svih korištenih paketa.
 - Bez interneta, bez računa, bez oglasiv.
 
 ## Web verzija
@@ -53,6 +56,8 @@ flutter build web --release --base-href /glagoljska-pisanka/
 - `lib/letters.dart` — popis slova, riječi i slika (emoji)
 - `lib/trace_screen.dart` — ekran za pisanje i prepoznavanje popunjenosti
 - `lib/audio_service.dart` — sloj za reprodukciju glasa i pričuvni TTS
+- `lib/about_screen.dart` — ekran „O aplikaciji” s README-om i licencama
+- `lib/app_info.dart` — autorica i verzija aplikacije
 - `lib/main.dart` — početni ekran s mrežom slova
 - `assets/fonts/GlagolicaMissalDB.ttf` — font uglate glagoljice
   (CC BY-SA 4.0; vidi `assets/fonts/LICENSE-GlagolicaMissalDB.txt` i

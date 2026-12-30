@@ -1,22 +1,48 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
+import 'about_screen.dart';
+import 'app_info.dart';
 import 'audio_service.dart';
 import 'letters.dart';
 import 'trace_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  _registerLicences();
   runApp(const GlagoljicaApp());
+}
+
+/// Licenca koda, obavijesti i licenca fonta prikazuju se i na standardnom
+/// Flutterovom ekranu s licencama („Licence korištenih paketa”).
+void _registerLicences() {
+  LicenseRegistry.addLicense(() async* {
+    yield LicenseEntryWithLineBreaks(
+      ['Glagoljska pisanka'],
+      await rootBundle.loadString('LICENSE'),
+    );
+    yield LicenseEntryWithLineBreaks(
+      ['Glagoljska pisanka — obavijesti'],
+      await rootBundle.loadString('NOTICE'),
+    );
+  });
+  LicenseRegistry.addLicense(() async* {
+    final attribution =
+        await rootBundle.loadString('assets/fonts/LICENSE-GlagolicaMissalDB.txt');
+    final legal =
+        await rootBundle.loadString('assets/fonts/CC-BY-SA-4.0-pravni-tekst.txt');
+    yield LicenseEntryWithLineBreaks(
+      ['Glagolica Missal DB (font)'],
+      '$attribution\n\n$legal',
+    );
+  });
 }
 
 const Color _seedColor = Color(0xFF2E7D6B);
 const Color _background = Color(0xFFFFF9F0);
-
-/// Autorica aplikacije i verzija prikazane na početnom (učitavajućem) ekranu.
-const String kAppAuthor = 'Anja Kajza';
-const String kAppVersion = '1.0.0';
 
 class GlagoljicaApp extends StatelessWidget {
   const GlagoljicaApp({super.key});
@@ -190,10 +216,18 @@ class HomeScreen extends StatelessWidget {
             color: theme.colorScheme.onSurfaceVariant,
           ),
         );
+        final infoButton = IconButton(
+          iconSize: 22,
+          tooltip: 'O aplikaciji',
+          color: theme.colorScheme.onSurfaceVariant,
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute(builder: (_) => const AboutScreen()),
+          ),
+          icon: const Icon(Icons.info_outline_rounded),
+        );
         if (w >= 620) {
           return Row(
-            crossAxisAlignment: CrossAxisAlignment.baseline,
-            textBaseline: TextBaseline.alphabetic,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               Flexible(child: title),
               const SizedBox(width: 16),
@@ -203,12 +237,21 @@ class HomeScreen extends StatelessWidget {
                   child: subtitle,
                 ),
               ),
+              infoButton,
             ],
           );
         }
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          children: [title, const SizedBox(height: 2), subtitle],
+          children: [
+            Row(
+              children: [
+                Expanded(child: title),
+                infoButton,
+              ],
+            ),
+            subtitle,
+          ],
         );
       },
     );

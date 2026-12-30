@@ -25,6 +25,9 @@ flutter:
     - assets/audio/
     - assets/fonts/LICENSE-GlagolicaMissalDB.txt
     - assets/fonts/CC-BY-SA-4.0-pravni-tekst.txt
+    - README.md
+    - NOTICE
+    - LICENSE
 
   fonts:
     - family: Glagolica
