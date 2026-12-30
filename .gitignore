@@ -44,3 +44,6 @@ app.*.map.json
 /android/app/release
 
 .github-token
+
+# Web build (objavljuje se na gh-pages granu)
+build/web/

@@ -28,11 +28,24 @@ izgovori na hrvatskom jeziku.
   vizualni znak da uređaj govori.
 - Bez interneta, bez računa, bez oglasiv.
 
-## Pokretanje
+## Web verzija
+
+Aplikacija radi i u web pregledniku (Flutter Web):
+
+<https://anjak-kajza.github.io/glagoljska-pisanka/>
+
+Web inačica objavljena je na grani `gh-pages` (sadržaj mape `build/web`, s
+`<base href="/glagoljska-pisanka/">`). Za objavu na GitHub Pages treba u
+postavkama repoa uključiti **Settings → Pages → Deploy from a branch →
+`gh-pages` / (root)**; repo mora biti javan.
+
+Lokalna izrada i pokretanje:
 
 ```bash
 flutter pub get
-flutter run
+flutter run                 # Android
+flutter run -d chrome       # web
+flutter build web --release --base-href /glagoljska-pisanka/
 ```
 
 ## Struktura
