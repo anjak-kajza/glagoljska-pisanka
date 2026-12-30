@@ -8,10 +8,6 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: web-objava
-  cancel-in-progress: true
-
 jobs:
   web:
     runs-on: ubuntu-latest
