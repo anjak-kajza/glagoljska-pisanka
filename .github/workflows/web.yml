@@ -31,7 +31,7 @@ jobs:
         run: |
           touch build/web/.nojekyll
           cd build/web
-          git init -q -b gh-pages
+          git init -q --object-format=sha256 -b gh-pages
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
