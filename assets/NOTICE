@@ -1,0 +1,15 @@
+Glagoljska pisanka
+Autorska prava 2026. Anja Kajza
+
+Kod je objavljen pod licencom Apache License, Version 2.0 (vidi LICENSE).
+
+Font u assets/fonts/GlagolicaMissalDB.ttf:
+„Glagolica Missal DB” v0.2
+Izvornik: „Glagolica Missal DPG” — Nenad Hančić-Matejić (2011.)
+Prilagodba za Unicode: Daniel Bunčić (2018.)
+Licenca: CC BY-SA 4.0 — vidi assets/fonts/LICENSE-GlagolicaMissalDB.txt i
+assets/fonts/CC-BY-SA-4.0-pravni-tekst.txt.
+Zahvaljujemo autorima na ustupljenom fontu i dopuštenju za korištenje.
+
+Glasovni isječci (assets/audio/): izrađeni modelom Supertonic 3 (Supertone).
+Zahvaljujemo autorima modela i razvojnom okviru Flutter/Dart.

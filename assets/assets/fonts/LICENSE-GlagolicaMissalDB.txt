@@ -1,0 +1,14 @@
+Glagolica Missal DB (verzija 0.2)
+Unicode OpenType font za uglatu glagoljicu.
+
+Izvornik: „Glagolica Missal DPG” — Nenad Hančić-Matejić (2011.)
+Prilagodba za Unicode: Daniel Bunčić (2018.)
+Izvor: https://slavistik.phil-fak.uni-koeln.de/buncic/tech
+
+Licenca: Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0 — Priznanje autorstva — dijeljenje pod istim uvjetima 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+Puni pravni tekst licence: CC-BY-SA-4.0-pravni-tekst.txt
+
+Font se u aplikaciji koristi neizmijenjen. Zahvaljujemo autorima,
+Nenadu Hančiću-Matejiću i Danielu Bunčiću, na ustupljenom fontu.
